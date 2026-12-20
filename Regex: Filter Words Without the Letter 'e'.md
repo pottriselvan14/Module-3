@@ -14,7 +14,15 @@ To write a Python program that filters out and returns all elements from a list 
 5. Print the final filtered list.
 
 ## 🧾 Program
-Add code here
+import re
+
+words = ["apple", "banana", "cat", "orange", "dog"]
+
+result = [word for word in words if not re.search("e", word)]
+
+print("Words without letter 'e':", result)
 ## Output
+<img width="752" height="262" alt="image" src="https://github.com/user-attachments/assets/c017d3d4-9219-4b42-b292-e9e17a5b84ea" />
 
 ## Result
+the program was successfully
